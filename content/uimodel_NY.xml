@@ -1,0 +1,1470 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="NY" info="Nyilatkozat (nemleges)" mainDocumentId="NY" major="54" minor="0" mukodesiMod="NORMAL" name="NY" templateType="single" tipus="BEVALLAS" webDefaultLength="4" webInfo="Nyilatkozat a nulla értékadatú bevallás kiváltásáról" webName="NY" webOnell="false">
+    <Form id="NY" name="NY" webDefaultLength="4" webInfo="Nyilatkozat a nulla értékadatú bevallás kiváltásáról" webName="NY">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <DynamicStructure id="120025" maxCount="15">
+            <PartIndex fgId="120025" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120003" name="Adózó adatai" wId="FG1">
+            <Fid>0A0001C004A</Fid>
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C00587A</Fid>
+            <Fid>0A0001C00586A</Fid>
+            <Fid>0A0001C006A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C004A" label="Adózó adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adószám" webLength="4" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001C001A" label="Adózó adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adóazonosító" webLength="4" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG3">
+                        <Field id="0A0001C00587A" label="Őstermelők családi gazdaságának nyilvántartási száma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="családi_gazdaság_száma" webLength="4" wId="FG1_G1_I1_IG3_F1" calculated="false" default="false" irids="8" mask="OCSG-########" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG1_G1_I1_IG4">
+                        <Field id="0A0001C00586A" label="Őstermelői tevékenység azonosító" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="tevékenység_azonosító" webLength="4" wId="FG1_G1_I1_IG4_F1" calculated="false" default="false" irids="8" mask="NEBIH##########" maxLength="15" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="Adózó neve" type="TITLEGROUP" wId="FG1_TG2">
+                <Layout type="GROUP" wId="FG1_TG2_G1">
+                    <Layout type="INLINE" wId="FG1_TG2_G1_I1">
+                        <Layout fixGrid="false" grid="12" type="INLINE_GROUP" wId="FG1_TG2_G1_I1_IG1">
+                            <Field ariaText="Adózó neve" id="0A0001C006A" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adózó_név" webLength="12" wId="FG1_TG2_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" fgroupType="NORMAL" id="120010" name="Ügyintéző adatai" wId="FG2">
+            <Fid>0A0001C030A</Fid>
+            <Fid>0A0001C029A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001C030A" label="Ügyintéző neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ügyintéző_név" webLength="8" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001C029A" label="telefonszáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ügyintéző_tel" webLength="4" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="true" index="2" maxCount="1" nextId="120026" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120025" name="Kiváltott bevallások feltüntetése" wId="FG3">
+            <Fid>0A0001D0001AA</Fid>
+            <Fid>0A0001D0001FA</Fid>
+            <Fid>0A0001D0001BA</Fid>
+            <Fid>0A0001D0001CA</Fid>
+            <Fid>0A0001D0001DA</Fid>
+            <Fid>0A0001D0001EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE_JOINT" wId="FG3_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG3_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0001AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A1" webLength="2" wId="FG3_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" help="D_12791.html" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0001FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F1" webLength="2" wId="FG3_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" help="D_13098.html" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0001BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B1" webLength="2" wId="FG3_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" help="D_12787.html" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0001CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C1" webLength="2" wId="FG3_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0001DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D1" webLength="2" wId="FG3_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" help="D_12789.html" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0001EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E1" webLength="2" wId="FG3_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120028" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120026" name="Mezőcsoport" wId="FG4">
+            <Fid>0A0001D0002AA</Fid>
+            <Fid>0A0001D0002FA</Fid>
+            <Fid>0A0001D0002BA</Fid>
+            <Fid>0A0001D0002CA</Fid>
+            <Fid>0A0001D0002DA</Fid>
+            <Fid>0A0001D0002EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG4_G1">
+                <Layout type="INLINE_JOINT" wId="FG4_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG4_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0002AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A2" webLength="2" wId="FG4_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0002FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F2" webLength="2" wId="FG4_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0002BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B2" webLength="2" wId="FG4_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0002CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C2" webLength="2" wId="FG4_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0002DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D2" webLength="2" wId="FG4_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0002EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E2" webLength="2" wId="FG4_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120029" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120028" name="Mezőcsoport" wId="FG5">
+            <Fid>0A0001D0003AA</Fid>
+            <Fid>0A0001D0003FA</Fid>
+            <Fid>0A0001D0003BA</Fid>
+            <Fid>0A0001D0003CA</Fid>
+            <Fid>0A0001D0003DA</Fid>
+            <Fid>0A0001D0003EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG5_G1">
+                <Layout type="INLINE_JOINT" wId="FG5_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG5_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0003AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A3" webLength="2" wId="FG5_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0003FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F3" webLength="2" wId="FG5_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0003BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B3" webLength="2" wId="FG5_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0003CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C3" webLength="2" wId="FG5_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0003DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D3" webLength="2" wId="FG5_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0003EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E3" webLength="2" wId="FG5_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120030" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120029" name="Mezőcsoport" wId="FG6">
+            <Fid>0A0001D0004AA</Fid>
+            <Fid>0A0001D0004FA</Fid>
+            <Fid>0A0001D0004BA</Fid>
+            <Fid>0A0001D0004CA</Fid>
+            <Fid>0A0001D0004DA</Fid>
+            <Fid>0A0001D0004EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG6_G1">
+                <Layout type="INLINE_JOINT" wId="FG6_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG6_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0004AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A4" webLength="2" wId="FG6_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0004FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F4" webLength="2" wId="FG6_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0004BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B4" webLength="2" wId="FG6_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0004CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C4" webLength="2" wId="FG6_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0004DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D4" webLength="2" wId="FG6_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0004EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E4" webLength="2" wId="FG6_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120031" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120030" name="Mezőcsoport" wId="FG7">
+            <Fid>0A0001D0005AA</Fid>
+            <Fid>0A0001D0005FA</Fid>
+            <Fid>0A0001D0005BA</Fid>
+            <Fid>0A0001D0005CA</Fid>
+            <Fid>0A0001D0005DA</Fid>
+            <Fid>0A0001D0005EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG7_G1">
+                <Layout type="INLINE_JOINT" wId="FG7_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG7_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG7_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0005AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A5" webLength="2" wId="FG7_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG7_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0005FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F5" webLength="2" wId="FG7_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG7_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0005BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B5" webLength="2" wId="FG7_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG7_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0005CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C5" webLength="2" wId="FG7_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG7_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0005DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D5" webLength="2" wId="FG7_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG7_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0005EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E5" webLength="2" wId="FG7_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120032" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120031" name="Mezőcsoport" wId="FG8">
+            <Fid>0A0001D0006AA</Fid>
+            <Fid>0A0001D0006FA</Fid>
+            <Fid>0A0001D0006BA</Fid>
+            <Fid>0A0001D0006CA</Fid>
+            <Fid>0A0001D0006DA</Fid>
+            <Fid>0A0001D0006EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG8_G1">
+                <Layout type="INLINE_JOINT" wId="FG8_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG8_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG8_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0006AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A6" webLength="2" wId="FG8_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG8_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0006FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F6" webLength="2" wId="FG8_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG8_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0006BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B6" webLength="2" wId="FG8_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG8_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0006CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C6" webLength="2" wId="FG8_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG8_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0006DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D6" webLength="2" wId="FG8_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG8_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0006EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E6" webLength="2" wId="FG8_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120033" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120032" name="Mezőcsoport" wId="FG9">
+            <Fid>0A0001D0007AA</Fid>
+            <Fid>0A0001D0007FA</Fid>
+            <Fid>0A0001D0007BA</Fid>
+            <Fid>0A0001D0007CA</Fid>
+            <Fid>0A0001D0007DA</Fid>
+            <Fid>0A0001D0007EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG9_G1">
+                <Layout type="INLINE_JOINT" wId="FG9_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG9_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG9_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0007AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A7" webLength="2" wId="FG9_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG9_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0007FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F7" webLength="2" wId="FG9_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG9_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0007BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B7" webLength="2" wId="FG9_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG9_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0007CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C7" webLength="2" wId="FG9_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG9_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0007DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D7" webLength="2" wId="FG9_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG9_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0007EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E7" webLength="2" wId="FG9_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120034" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120033" name="Mezőcsoport" wId="FG10">
+            <Fid>0A0001D0008AA</Fid>
+            <Fid>0A0001D0008FA</Fid>
+            <Fid>0A0001D0008BA</Fid>
+            <Fid>0A0001D0008CA</Fid>
+            <Fid>0A0001D0008DA</Fid>
+            <Fid>0A0001D0008EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG10_G1">
+                <Layout type="INLINE_JOINT" wId="FG10_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG10_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG10_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0008AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A8" webLength="2" wId="FG10_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG10_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0008FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F8" webLength="2" wId="FG10_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG10_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0008BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B8" webLength="2" wId="FG10_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG10_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0008CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C8" webLength="2" wId="FG10_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG10_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0008DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D8" webLength="2" wId="FG10_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG10_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0008EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E8" webLength="2" wId="FG10_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120035" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120034" name="Mezőcsoport" wId="FG11">
+            <Fid>0A0001D0009AA</Fid>
+            <Fid>0A0001D0009FA</Fid>
+            <Fid>0A0001D0009BA</Fid>
+            <Fid>0A0001D0009CA</Fid>
+            <Fid>0A0001D0009DA</Fid>
+            <Fid>0A0001D0009EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG11_G1">
+                <Layout type="INLINE_JOINT" wId="FG11_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG11_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG11_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0009AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A9" webLength="2" wId="FG11_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG11_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0009FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F9" webLength="2" wId="FG11_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG11_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0009BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B9" webLength="2" wId="FG11_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG11_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0009CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C9" webLength="2" wId="FG11_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG11_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0009DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D9" webLength="2" wId="FG11_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG11_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0009EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E9" webLength="2" wId="FG11_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120036" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120035" name="Mezőcsoport" wId="FG12">
+            <Fid>0A0001D0010AA</Fid>
+            <Fid>0A0001D0010FA</Fid>
+            <Fid>0A0001D0010BA</Fid>
+            <Fid>0A0001D0010CA</Fid>
+            <Fid>0A0001D0010DA</Fid>
+            <Fid>0A0001D0010EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG12_G1">
+                <Layout type="INLINE_JOINT" wId="FG12_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG12_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG12_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0010AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A10" webLength="2" wId="FG12_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG12_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0010FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F10" webLength="2" wId="FG12_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG12_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0010BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B10" webLength="2" wId="FG12_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG12_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0010CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C10" webLength="2" wId="FG12_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG12_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0010DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D10" webLength="2" wId="FG12_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG12_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0010EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E10" webLength="2" wId="FG12_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120037" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120036" name="Mezőcsoport" wId="FG13">
+            <Fid>0A0001D0011AA</Fid>
+            <Fid>0A0001D0011FA</Fid>
+            <Fid>0A0001D0011BA</Fid>
+            <Fid>0A0001D0011CA</Fid>
+            <Fid>0A0001D0011DA</Fid>
+            <Fid>0A0001D0011EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG13_G1">
+                <Layout type="INLINE_JOINT" wId="FG13_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG13_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG13_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0011AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A11" webLength="2" wId="FG13_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG13_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0011FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F11" webLength="2" wId="FG13_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG13_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0011BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B11" webLength="2" wId="FG13_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG13_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0011CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C11" webLength="2" wId="FG13_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG13_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0011DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D11" webLength="2" wId="FG13_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG13_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0011EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E11" webLength="2" wId="FG13_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120038" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120037" name="Mezőcsoport" wId="FG14">
+            <Fid>0A0001D0012AA</Fid>
+            <Fid>0A0001D0012FA</Fid>
+            <Fid>0A0001D0012BA</Fid>
+            <Fid>0A0001D0012CA</Fid>
+            <Fid>0A0001D0012DA</Fid>
+            <Fid>0A0001D0012EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG14_G1">
+                <Layout type="INLINE_JOINT" wId="FG14_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG14_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG14_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0012AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A12" webLength="2" wId="FG14_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG14_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0012FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F12" webLength="2" wId="FG14_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG14_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0012BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B12" webLength="2" wId="FG14_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG14_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0012CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C12" webLength="2" wId="FG14_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG14_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0012DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D12" webLength="2" wId="FG14_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG14_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0012EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E12" webLength="2" wId="FG14_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120039" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120038" name="Mezőcsoport" wId="FG15">
+            <Fid>0A0001D0013AA</Fid>
+            <Fid>0A0001D0013FA</Fid>
+            <Fid>0A0001D0013BA</Fid>
+            <Fid>0A0001D0013CA</Fid>
+            <Fid>0A0001D0013DA</Fid>
+            <Fid>0A0001D0013EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG15_G1">
+                <Layout type="INLINE_JOINT" wId="FG15_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG15_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG15_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0013AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A13" webLength="2" wId="FG15_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG15_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0013FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F13" webLength="2" wId="FG15_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG15_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0013BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B13" webLength="2" wId="FG15_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG15_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0013CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C13" webLength="2" wId="FG15_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG15_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0013DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D13" webLength="2" wId="FG15_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG15_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0013EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E13" webLength="2" wId="FG15_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120040" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120039" name="Mezőcsoport" wId="FG16">
+            <Fid>0A0001D0014AA</Fid>
+            <Fid>0A0001D0014FA</Fid>
+            <Fid>0A0001D0014BA</Fid>
+            <Fid>0A0001D0014CA</Fid>
+            <Fid>0A0001D0014DA</Fid>
+            <Fid>0A0001D0014EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG16_G1">
+                <Layout type="INLINE_JOINT" wId="FG16_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG16_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG16_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0014AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A14" webLength="2" wId="FG16_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG16_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0014FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F14" webLength="2" wId="FG16_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG16_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0014BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B14" webLength="2" wId="FG16_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG16_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0014CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C14" webLength="2" wId="FG16_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG16_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0014DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D14" webLength="2" wId="FG16_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG16_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0014EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E14" webLength="2" wId="FG16_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="VERTICAL" defaultGroup="false" index="-1" maxCount="1" nextId="120025" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120040" name="Mezőcsoport" wId="FG17">
+            <Fid>0A0001D0015AA</Fid>
+            <Fid>0A0001D0015FA</Fid>
+            <Fid>0A0001D0015BA</Fid>
+            <Fid>0A0001D0015CA</Fid>
+            <Fid>0A0001D0015DA</Fid>
+            <Fid>0A0001D0015EA</Fid>
+            <EnabledView>VERTICAL</EnabledView>
+            <Layout type="GROUP" wId="FG17_G1">
+                <Layout type="INLINE_JOINT" wId="FG17_G1_IJ1">
+                    <Layout type="INLINE_JOINT_GROUP" wId="FG17_G1_IJ1_IJG1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG17_G1_IJ1_IJG1_IG1">
+                            <Field id="0A0001D0015AA" label="Nyilatkozat által kiváltott bevallás száma  (a)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]A15" webLength="2" wId="FG17_G1_IJ1_IJG1_IG1_F1" calculated="false" default="false" dynList="true" irids="8" matrixDelimiter="=" matrixFieldColNum="2" matrixFieldList="2,3" matrixId="ny" maxLength="20" metaType="1" validation="true"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG17_G1_IJ1_IJG1_IG2">
+                            <Field id="0A0001D0015FA" label="Nyilatkozat által kiváltott bevallás gyakorisága  (f)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[NY]F15" webLength="2" wId="FG17_G1_IJ1_IJG1_IG2_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG17_G1_IJ1_IJG1_IG3">
+                            <Field id="0A0001D0015BA" label="Éves bevallástípus bevallási időszak kezdete  (b)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]B15" webLength="2" wId="FG17_G1_IJ1_IJG1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG17_G1_IJ1_IJG1_IG4">
+                            <Field id="0A0001D0015CA" label="Éves bevallástípus bevallási időszak vége  (c)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]C15" webLength="2" wId="FG17_G1_IJ1_IJG1_IG4_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG17_G1_IJ1_IJG1_IG5">
+                            <Field id="0A0001D0015DA" label="Havi, negyedéves bevallástípus bevallási időszak kezdete  (d)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]D15" webLength="2" wId="FG17_G1_IJ1_IJG1_IG5_F1" calculated="false" default="false" irids="3" mask="####.##.##-" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG17_G1_IJ1_IJG1_IG6">
+                            <Field id="0A0001D0015EA" label="Havi, negyedéves bevallástípus bevallási időszak vége  (e)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[NY]E15" webLength="2" wId="FG17_G1_IJ1_IJG1_IG6_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Matrix name="ny">
+            <Value>k=2601=Bevallás az egyes adókötelezettségekről az államháztartással szemben</Value>
+            <Value>k=2608=Havi bevallás a kifizetésekkel, juttatásokkal összefüggő adóról, járulékokról és egyéb adatokról, valamint a szakképzési hozzájárulásról</Value>
+            <Value>k=2665=Áfa bevallás</Value>
+            <Value>b=2201=2023.02.27-től nem adható be!</Value>
+            <Value>b=2208=2023.01.13-tól nem adható be!</Value>
+            <Value>b=2265=2023.02.27-től nem adható be!</Value>
+            <Value>b=2301=2024.02.27-től nem adható be!</Value>
+            <Value>b=2308=2024.01.15-től nem adható be!</Value>
+            <Value>b=2365=2024.02.27-től nem adható be!</Value>
+            <Value>b=2401=2025.02.25-től nem adható be!</Value>
+            <Value>b=2408=2025.01.15-től nem adható be!</Value>
+            <Value>b=2465=2025.02.25-től nem adható be!</Value>
+            <Value>b=2501=2026.02.25-től nem adható be!</Value>
+            <Value>b=2508=2026.01.13-tól nem adható be!</Value>
+            <Value>b=2565=2026.02.25-től nem adható be!</Value>
+            <Value>b=2601=Beadható!</Value>
+            <Value>b=2608=Beadható!</Value>
+            <Value>b=2665=Beadható!</Value>
+        </Matrix>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem id="120001" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120003</FieldGroupId>
+                    <FieldGroupId>120010</FieldGroupId>
+                </MenuItem>
+                <MenuItem id="120015" leaf="true" name="Nyilatkozat által kiváltott bevallások" parentId="ROOT_MENUITEM" pos="2" wizard="false">
+                    <FieldGroupId>120025</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120015"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="error">
+            <CalcId>33</CalcId>
+            <Msg>Kikapcsolt állapotban van "A program kezelje a számított mezőket" funkció! A program helyes működéséhez kérjük, hogy kapcsolja be a "Kitöltő beállításai" menüpontban - a "Dokumentum szintű beállítások" rovatban - "A program kezelje a számított mezőket" funkciót. (Hibakód=&lt;M054&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="error">
+            <CalcId>15373</CalcId>
+            <Msg>Meghatalmazás, képviselet mezőcsoportban az eseti meghatalmazás csatolás, az állandó meghatalmazott, a pénzügyi képviselő és a törvényes képviselő jelölése mezők közül egyszerre csak egy lehet kitöltve. (Hibakód=&lt;h002&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="error">
+            <CalcId>15374</CalcId>
+            <Msg>Meghatalmazás, képviselet mezőcsoportban csak a Kiemelt Adó- és Vámigazgatóság (51-es igazgatósági kód) illetékességéhez tartozó adózók jelölhetik, hogy pénzügyi képviselővel rendelkeznek. (Hibakód=&lt;h007&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>15376</CalcId>
+            <Msg>[Nyomtatvány] A bevallási időszak végdátuma nem lehet korábbi, mint a bevallási időszak kezdő dátuma. (Hibakód=&lt;739546/n018&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
+            <CalcId>15377</CalcId>
+            <Msg>[Nyomtatvány] Kérem, adja meg a 17/R bizonylat vonalkódját/vonalkódjait, amennyiben történt részutalás, ellenkező esetben ne töltse ki a Részutalás mezőt! A 17/R vonalkód mezőket oszlop folytonosan kell kitölteni. Egy vonalkód csak egyszer szerepelhet. (Hibakód=&lt;356859/z019&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>15378</CalcId>
+            <Msg>[Nyomtatvány] A 17/R vonalkódja(i) mezőt csak részutalás esetén lehet kitölteni, ennek megtörténtét jelölje a Részutalás mezőben! Ha nem történt részutalás, akkor a mezőket hagyja üresen!  (Hibakód=&lt;356860/z020&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>15379</CalcId>
+            <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mező csak F3 kódú bevallás esetében tölthető ki!  (Hibakód=&lt;356861/z021&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>15380</CalcId>
+            <Msg>[Nyomtatvány] [REVIZORI] Az RDAT lapon a Felszámolás jellege mezőt F3 kódú bevallás esetében kötelező kitölteni!  (Hibakód=&lt;356862/z022&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>18746</CalcId>
+            <Msg>Ha a meghatalmazott, képviselő neve mező kitöltött, akkor az adóazonosító szám mező kitöltése is kötelező, és ha az adóazonosító szám mező kitöltött akkor a meghatalmazott, képviselő neve mező kitöltése is kötelező.  A meghatalmazott, képviselő azonosító száma kitöltése esetén 10 vagy 11 karakter hosszú lehet, és nem lehet azonos az adózó adóazonosító jelével vagy adószámával. (Hibakód=&lt;h010&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>18747</CalcId>
+            <Msg>Ha az "Állami adó- és vámhatósághoz bejelentett, az adatszolgáltatás/bevallás aláírására jogosult állandó meghatalmazás jelölése" vagy az "Eseti meghatalmazás csatolásának jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett pénzügyi képviselő jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett törvényes képviselő jelölése" mezők közül valamelyik kitöltött, akkor a "Meghatalmazott, képviselő neve" és az "Adóazonosító száma" mezők kitöltése is kötelező. Fordítva is igaz, ha a "Meghatalmazott, képviselő neve" és az "Adóazonosító száma" mezők kitöltöttek, akkor az "Állami adó- és vámhatósághoz bejelentett, az adatszolgáltatás/bevallás aláírására jogosult állandó meghatalmazás jelölése" vagy az "Eseti meghatalmazás csatolásának jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett pénzügyi képviselő jelölése" vagy az "Állami adó- és vámhatósághoz bejelentett törvényes képviselő jelölése" mezők közül valamelyik kötelezően kitöltendő.  (Hibakód=&lt;h011&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="warning">
+            <CalcId>15375</CalcId>
+            <Msg>Meghatalmazás, képviselet mezőcsoportban jelölték, hogy állandó meghatalmazottként nyújtották be a nyomtatványt. A beérkezett bizonylatok esetében az állandó meghatalmazás tényét, érvényességét a NAV vizsgálja a már bejelentett adatok alapján. (Hibakód=&lt;h008&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>100001</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>9</CalcId>
+            <Msg>Ha az Ön által feltüntetett adószám első számjegye 1, 2, 3 értékű, akkor a nyomtatvány főlapján nem töltheti ki az adóazonosító jelet. (Hibakód=&lt;739542/b006&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>10</CalcId>
+            <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;779082/b002&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="error">
+            <CalcId>138</CalcId>
+            <Msg>Ha az azonosító adatoknál az adószám mező kitöltött és az első számjegye 4, 5, 6, 7 vagy 9, akkor az adóazonosító jel mező is kötelezően kitöltendő! (Hibakód=&lt;995969/M055&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>18737</CalcId>
+            <Msg>Ha az azonosító adatoknál az adószám mező kitöltött és az első számjegye 1, 2, vagy 3, akkor az Adózó adóazonosító jele nem tölthető ki! (Hibakód=&lt;884651/M057&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>18687</CalcId>
+            <Msg>Az Azonosító adatoknál vagy az adóazonosító jel vagy az adózó adószáma kötelezően kitöltendő! (Hibakód=&lt;822138/M045&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>11</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás.. (Hibakód=&lt;M153&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="warning">
+            <CalcId>18686</CalcId>
+            <Msg>Felhívjuk szíves figyelmét, hogy ha rendelkezik adószámmal, úgy kérjük töltse ki az adózó adószáma mezőt is! (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="warning">
+            <CalcId>18739</CalcId>
+            <CalcId>18738</CalcId>
+            <Msg>Az "Őstermelői tevékenység azonosító" és az "Őstermelők családi gazdaságának nyilvántartási száma" rovatot csak abban az esetben töltheti ki, ha az adószám nem 1-gyel, 2-vel, 3-mal kezdődik.   (Hibakód=&lt;M142&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="warning">
+            <CalcId>18741</CalcId>
+            <Msg>Kérjük ellenőrizze, hogy az "Őstermelői tevékenység azonosító" rovatot megfelelően töltötte-e ki.  (Hibakód=&lt;M144&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="warning">
+            <CalcId>18740</CalcId>
+            <Msg>Kérjük ellenőrizze, hogy az "Őstermelők családi gazdaságának nyilvántartási száma" rovatot megfelelően töltötte-e ki.  (Hibakód=&lt;M143&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>18736</CalcId>
+            <Msg>Az Azonosító adatoknál az adózó neve kötelezően kitöltendő! (Hibakód=&lt;884650/M002&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>95</CalcId>
+            <CalcId>94</CalcId>
+            <Msg>Ha az ügyintéző neve kitöltött, akkor a telefonszámát is kérjük megadni (fordítva is igaz)! (Hibakód=&lt;948125/M053&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="warning">
+            <CalcId>15336</CalcId>
+            <Msg>Kérjük, hogy az esetleges későbbi egyeztetések érdekében - az Azonosító adatoknál - az ügyintéző neve és telefonszáma adatokat töltse ki!  (Hibakód=&lt;948139/M010&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="error">
+            <CalcId>7</CalcId>
+            <CalcId>8</CalcId>
+            <Msg>A Nyilatkozat által kiváltott bevallásoknál az első sor kötelezően kitöltendő! (Hibakód=&lt;1066756/M031&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="error">
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <CalcId>36</CalcId>
+            <Msg>A Nyilatkozat által kiváltott bevallásoknál a sorokat folyamatosan kell kitölteni!  (Hibakód=&lt;822157/M032&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="error">
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <CalcId>37</CalcId>
+            <Msg>Ha a Nyilatkozat által kiváltott bevallásoknál a b) és c) rovat, vagy a d) és e) rovat (kezdő és végdátum) kitöltött, akkor az a) rovatot is ki kell tölteni (a Nyilatkozat benyújtásával kiváltott bizonylat számát fel kell tüntetni)! (Hibakód=&lt;822158/M051&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="error">
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <CalcId>15381</CalcId>
+            <Msg>A 2508 bevallásról nyilatkozni 2026.01.12-ig lehet. A 2501 és 2565 bevallások nyilatkozati határideje 2026.02.25. (Hibakód=&lt;M101&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="error">
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <CalcId>18735</CalcId>
+            <Msg>A 2501 és 2565 jelű bevallás nem választható 2026.02.25-ét követően! (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="error">
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <CalcId>15364</CalcId>
+            <Msg>Ha az a) mező értéke 2601 vagy 2665 és a bevallás gyakorisága (f) "E" - éves, akkor a b) mező kezdő dátuma csak 2026. évi lehet! (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="error">
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <CalcId>15360</CalcId>
+            <Msg>Ha 2501 vagy 2565 bevallásról nyilatkozik és a bevallásának gyakorisága "E" - éves, akkor a bevallási időszak kezdő dátuma csak 2025. évi lehet! (Hibakód=&lt;M026&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="error">
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <CalcId>15346</CalcId>
+            <Msg>Ha 2501 vagy 2565 bevallásról nyilatkozik, akkor vagy az éves bevallás típus vagy a havi, negyedéves bevallás típus időszakát ki kell tölteni. Az időszak kezdő és záró dátumát együttesen kell megadni.  (Hibakód=&lt;M131&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="error">
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <CalcId>48</CalcId>
+            <CalcId>58</CalcId>
+            <CalcId>73</CalcId>
+            <CalcId>83</CalcId>
+            <Msg>Ha a Nyilatkozat által kiváltott bevallásoknál a bevallás gyakorisága (f) "N" - negyedéves, akkor csak a d)-e) rovat tölthető ki!  (Hibakód=&lt;822160/M062&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="error">
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <CalcId>49</CalcId>
+            <CalcId>59</CalcId>
+            <CalcId>72</CalcId>
+            <CalcId>82</CalcId>
+            <Msg>Ha a Nyilatkozat által kiváltott bevallásoknál a bevallás gyakorisága (f) "H" - havi, akkor csak a d)-e) rovat tölthető ki! (Hibakód=&lt;822159/M061&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="error">
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <CalcId>50</CalcId>
+            <CalcId>61</CalcId>
+            <CalcId>71</CalcId>
+            <CalcId>80</CalcId>
+            <Msg>Ha a Nyilatkozat által kiváltott bevallásoknál a bevallás gyakorisága (f) "E" - éves, akkor csak a b)-c) rovat tölthető ki, melyben az időtartam 1 évnél hosszabb nem lehet és az időszak utolsó napja csak az év utolsó napja lehet!  (Hibakód=&lt;822161/M063&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="error">
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <CalcId>57</CalcId>
+            <Msg>Ha a b) rovat kitöltött, akkor a c) rovat is kötelezően kitöltendő (fordítva is igaz)! (Hibakód=&lt;672684/M021&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <CalcId>63</CalcId>
+            <CalcId>84</CalcId>
+            <Msg>A b)-c) és d)-e) rovatokban az év csak azonos lehet! (Hibakód=&lt;672688/M059&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="error">
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <CalcId>60</CalcId>
+            <CalcId>81</CalcId>
+            <Msg>A b)-c) és a d)-e) rovatok közötti összefüggésnél a bevallás kezdete (b, d rovat) korábbi vagy azonos legyen, mint a záró napja (c, e rovat)! (Hibakód=&lt;672690/M067&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="error">
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <CalcId>15333</CalcId>
+            <Msg>Ha 2608 bevallásról nyilatkozik a bevallási időszak kezdő dátuma a 2026-os év bármely hónapjának bármely napja lehet. (Hibakód=&lt;M128&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="error">
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <CalcId>15334</CalcId>
+            <Msg>Ha 2501 vagy 2565 bevallásról nyilatkozik, akkor a havi, negyedéves bevallási időszak kezdete a 2025-ös év bármely hónapjának bármely napja lehet! (Hibakód=&lt;M129&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="error">
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <CalcId>15366</CalcId>
+            <Msg>Ha az a) mező értéke 2665,  akkor a d) mezőben lévő kezdő dátum a 2026-os év bármely hónapjának bármely napja lehet! (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="43" msgLevel="warning">
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <CalcId>18742</CalcId>
+            <CalcId>18743</CalcId>
+            <Msg>Felhívjuk szíves figyelmét arra, hogy - általános esetben - az ÁFA bevallás kiváltására irányuló nyilatkozatát a gyakoriságnak megfelelő időtartamra szükséges kitölteni. Kérjük vizsgálja felül a bevallási időszak kezdő dátumát! (Hibakód=&lt;M148&gt;)</Msg>
+        </Message>
+        <Message id="44" msgLevel="error">
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <CalcId>79</CalcId>
+            <Msg>Ha a d) rovat kitöltött, akkor az e) rovat is kötelezően kitöltendő (fordítva is igaz)! (Hibakód=&lt;672687/M028&gt;)</Msg>
+        </Message>
+        <Message id="45" msgLevel="error">
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <CalcId>15361</CalcId>
+            <Msg>Ha 2501 vagy 2565 bevallásról nyilatkozik, akkor a havi, negyedéves bevallási időszak vége a 2025-ös év bármely hónapjának utolsó napja lehet! (Hibakód=&lt;M102&gt;)</Msg>
+        </Message>
+        <Message id="46" msgLevel="error">
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <CalcId>15365</CalcId>
+            <Msg>Ha az a) mező értéke 2665, akkor az e) mező dátuma a 2026-os év bármely hónapjának utolsó napja lehet! (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="47" msgLevel="error">
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <CalcId>15332</CalcId>
+            <Msg>2608 bevallás választása esetán a bevallási időszak záró dátuma a 2026-os év bármely hónapjának utolsó napja lehet! (Hibakód=&lt;M020&gt;)</Msg>
+        </Message>
+        <Message id="48" msgLevel="error">
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <CalcId>15367</CalcId>
+            <Msg>Ha 2601 vagy 2665 bevallásról nyilatkozik, akkor vagy az éves bevallás típus vagy a havi, negyedéves bevallás típus időszakát ki kell tölteni. Az időszak kezdő és záró dátumát együttesen kell megadni.  (Hibakód=&lt;M130&gt;)</Msg>
+        </Message>
+        <Message id="49" msgLevel="error">
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <CalcId>18745</CalcId>
+            <Msg>Felhívjuk szíves figyelmét arra, hogy - általános esetben a 01-es bevallás kiváltására irányuló nyilatkozatát a gyakoriságnak megfelelő időtartamra szükséges kitölteni. Kérjük vizsgálja felül a bevallási időszak záró dátumát! (Hibakód=&lt;M151&gt;)</Msg>
+        </Message>
+        <Message id="50" msgLevel="warning">
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <CalcId>18744</CalcId>
+            <Msg>Felhívjuk szíves figyelmét arra, hogy - általános esetben - az ÁFA bevallás kiváltására irányuló nyilatkozatát a gyakoriságnak megfelelő időtartamra szükséges kitölteni. Kérjük vizsgálja felül a bevallási időszak záró dátumát! (Hibakód=&lt;M149&gt;)</Msg>
+        </Message>
+        <Message id="51" msgLevel="error">
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <CalcId>85</CalcId>
+            <Msg>Ha a Nyilatkozat által kiváltott bevallásoknál a bevallás száma (a) kitöltött, akkor a bevallás gyakorisága (f) kötelezően kitöltendő! (Hibakód=&lt;822162/M064&gt;)</Msg>
+        </Message>
+        <Message id="52" msgLevel="error">
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <CalcId>15303</CalcId>
+            <Msg>2608 bevallás választása esetén a bevallás gyakorisága csak havi lehet. (Hibakód=&lt;M022&gt;)</Msg>
+        </Message>
+        <Message id="53" msgLevel="error">
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <CalcId>18726</CalcId>
+            <Msg>"01-es bevallás jelölésénél nem választható a havi gyakoriság.  (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="54" msgLevel="warning">
+            <CalcId>18696</CalcId>
+            <CalcId>18712</CalcId>
+            <CalcId>18698</CalcId>
+            <CalcId>18713</CalcId>
+            <CalcId>18699</CalcId>
+            <CalcId>18714</CalcId>
+            <CalcId>18700</CalcId>
+            <CalcId>18715</CalcId>
+            <CalcId>18701</CalcId>
+            <CalcId>18716</CalcId>
+            <CalcId>18702</CalcId>
+            <CalcId>18717</CalcId>
+            <CalcId>18703</CalcId>
+            <CalcId>18718</CalcId>
+            <CalcId>18704</CalcId>
+            <CalcId>18719</CalcId>
+            <CalcId>18705</CalcId>
+            <CalcId>18720</CalcId>
+            <CalcId>18706</CalcId>
+            <CalcId>18721</CalcId>
+            <CalcId>18707</CalcId>
+            <CalcId>18722</CalcId>
+            <CalcId>18708</CalcId>
+            <CalcId>18723</CalcId>
+            <CalcId>18709</CalcId>
+            <CalcId>18724</CalcId>
+            <CalcId>18710</CalcId>
+            <CalcId>18725</CalcId>
+            <Msg>Felhívjuk szíves figyelmét, hogy ha az a) és f) rovatokban ugyanazon bevallásra és gyakoriságra kíván nyilatkozatot adni eltérő bevallási időszakra vonatkozóan, úgy azokat össze is vonhatja. Például, ha 2 sorban 2608 és H kerül beírásra úgy, hogy az egyik sorban 2026.02.01 - 2026.02.28, a második sorban 2026.03.01 - 2026.03.31. dátumok szerepelnek a d) és e) oszlopokban, akkor azt egy sorba is összevonhatja: 2026.02.01 - 2026.03.31. (Hibakód=&lt;M083&gt;)</Msg>
+        </Message>
+        <Message id="55" msgLevel="error">
+            <CalcId>15368</CalcId>
+            <CalcId>15369</CalcId>
+            <CalcId>15370</CalcId>
+            <Msg>Az F) blokk nem tölthető ki! (Hibakód=&lt;822153/M114&gt;)</Msg>
+        </Message>
+        <Message id="56" msgLevel="error">
+            <CalcId>4</CalcId>
+            <Msg>[MEGJ] Ha a lap kitöltött, akkor az oldalszám is kitöltendő folyamatos számozással! (Hibakód=&lt;384077/M074&gt;)</Msg>
+        </Message>
+        <Message id="57" msgLevel="error">
+            <CalcId>18728</CalcId>
+            <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1066616/w010&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+        <SearchFieldGroupId>120010</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <ValuesList id="1719124706" index="1">
+            <List>Dr.=Doktor</List>
+            <List>Dr. Dr.=Doktor Doktor</List>
+            <List>Id.=Idősb</List>
+            <List>Id. Dr.=Idősb. Doktor</List>
+            <List>Ifj.=Ifjabb</List>
+            <List>Ifj. Dr.=Ifjabb Doktor</List>
+            <List>Özv.=Özvegy</List>
+            <List>Özv. Dr.=Özvegy Doktor</List>
+            <List>Prof.=Professzor</List>
+            <List>Dr. Pr.=Doktor Professzor</List>
+            <List>Pr. Dr.=Professzor Doktor</List>
+            <Value>Dr.</Value>
+            <Value>Dr. Dr.</Value>
+            <Value>Id.</Value>
+            <Value>Id. Dr.</Value>
+            <Value>Ifj.</Value>
+            <Value>Ifj. Dr.</Value>
+            <Value>Özv.</Value>
+            <Value>Özv. Dr.</Value>
+            <Value>Prof.</Value>
+            <Value>Dr. Pr.</Value>
+            <Value>Pr. Dr.</Value>
+        </ValuesList>
+        <ValuesList id="-1661227483" index="2">
+            <List>H=havi</List>
+            <List>N=negyedéves</List>
+            <List>E=éves</List>
+            <Value>H</Value>
+            <Value>N</Value>
+            <Value>E</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
